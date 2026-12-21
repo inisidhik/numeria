@@ -6,103 +6,222 @@
   <meta name="theme-color" content="#101827">
   <meta name="description" content="Numeria adalah game RPG edukasi matematika yang mengajak siswa menjelajahi dunia, menyelesaikan quest, dan mempelajari SPLDV.">
   <title>Numeria — Petualangan Belajar Matematika</title>
+
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css?v=2.2.0">
-  <script src="./script.js?v=2.2.0" defer></script>
+
+  <!-- Styles and scripts -->
+  <link rel="stylesheet" href="./style.css?v=3.0.0">
+  <script src="./config.js?v=3.0.0" defer></script>
+  <script src="./script.js?v=3.0.0" defer></script>
 </head>
 <body>
   <header class="site-header" id="top">
     <nav class="nav container" aria-label="Navigasi utama">
-      <a class="brand" href="#top" aria-label="Numeria beranda"><span class="brand-mark">N</span><span>numeria<span class="brand-dot">.</span></span></a>
-      <button class="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false"><span></span><span></span></button>
-      <div class="nav-links">
+      <a class="brand" href="#top" aria-label="Numeria beranda">
+        <span class="brand-mark">N</span>
+        <span>numeria<span class="brand-dot">.</span></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="primary-navigation">
+        <span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="primary-navigation">
         <a href="#tentang">Tentang</a>
         <a href="#fitur">Fitur</a>
         <a href="#galeri">Galeri</a>
-        <a class="nav-download" href="#download" data-open-download>Unduh game <span aria-hidden="true">↗</span></a>
+        <button class="nav-download" type="button" data-open-download>
+          Unduh game <span aria-hidden="true">↗</span>
+        </button>
       </div>
     </nav>
   </header>
 
   <main>
-    <section class="hero">
-      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-glow glow-one" aria-hidden="true"></div>
+      <div class="hero-glow glow-two" aria-hidden="true"></div>
+
       <div class="container hero-grid">
         <div class="hero-copy">
           <div class="eyebrow"><span class="eyebrow-dot"></span> EDUCATIONAL ROLE-PLAYING GAME</div>
-          <h1>Belajar matematika,<br><span>mulai petualangan.</span></h1>
-          <p class="hero-lead">Masuki dunia Numeria. Jelajahi tempat baru, temui karakter unik, selesaikan quest, dan pahami Sistem Persamaan Linear Dua Variabel dengan cara yang lebih menyenangkan.</p>
+          <h1 id="hero-title">Belajar matematika,<br><span>mulai petualangan.</span></h1>
+          <p class="hero-lead">
+            Masuki dunia Numeria. Jelajahi tempat baru, temui karakter unik,
+            selesaikan quest, dan pahami Sistem Persamaan Linear Dua Variabel
+            dengan cara yang lebih menyenangkan.
+          </p>
+
           <div class="hero-actions">
-            <a class="button button-primary" href="#download" data-open-download>Unduh Numeria <span aria-hidden="true">↓</span></a>
-            <a class="button button-ghost" href="#galeri">Lihat gameplay <span aria-hidden="true">↗</span></a>
+            <button class="button button-primary" type="button" data-open-download>
+              Unduh Numeria <span aria-hidden="true">↓</span>
+            </button>
+            <a class="button button-ghost" href="#galeri">
+              Lihat gameplay <span aria-hidden="true">↗</span>
+            </a>
           </div>
-          <div class="hero-meta"><span><i class="meta-icon">✦</i> RPG 2D Pixel Art</span><span><i class="meta-icon">⌘</i> Pembelajaran SPLDV</span></div>
+
+          <div class="hero-meta">
+            <span><i class="meta-icon">✦</i> RPG 2D Pixel Art</span>
+            <span><i class="meta-icon">⌘</i> Pembelajaran SPLDV</span>
+          </div>
         </div>
+
         <div class="hero-visual">
           <div class="visual-frame">
             <img src="./assets/ss2.png" alt="Tampilan gameplay Numeria di dalam Academy Numeria">
-            <div class="visual-caption"><span class="live-dot"></span><span><strong>Explore Numeria</strong><small>Belajar melalui pengalaman bermain</small></span><span class="caption-arrow">↗</span></div>
+            <div class="visual-caption">
+              <span class="live-dot"></span>
+              <span><strong>Explore Numeria</strong><small>Belajar melalui pengalaman bermain</small></span>
+              <span class="caption-arrow" aria-hidden="true">↗</span>
+            </div>
           </div>
-          <div class="float-card float-card-top"><span class="float-icon">✧</span><span><strong>Learn by playing</strong><small>Petualangan edukatif</small></span></div>
-          <div class="float-card float-card-bottom"><span class="float-icon purple">⌁</span><span><strong>Quest & discovery</strong><small>Setiap misi punya cerita</small></span></div>
+          <div class="float-card float-card-top">
+            <span class="float-icon" aria-hidden="true">✧</span>
+            <span><strong>Learn by playing</strong><small>Petualangan edukatif</small></span>
+          </div>
+          <div class="float-card float-card-bottom">
+            <span class="float-icon purple" aria-hidden="true">⌁</span>
+            <span><strong>Quest &amp; discovery</strong><small>Setiap misi punya cerita</small></span>
+          </div>
         </div>
       </div>
-      <div class="hero-bottom container"><span>01 / INTRODUCING NUMERIA</span><span class="scroll-cue">SCROLL TO EXPLORE <b>↓</b></span></div>
+
+      <div class="hero-bottom container">
+        <span>01 / INTRODUCING NUMERIA</span>
+        <span class="scroll-cue">SCROLL TO EXPLORE <b>↓</b></span>
+      </div>
     </section>
 
-    <section class="section about-section" id="tentang">
+    <!-- About -->
+    <section class="section about-section" id="tentang" aria-labelledby="about-title">
       <div class="container about-grid">
         <div class="section-kicker">TENTANG NUMERIA <span>01</span></div>
         <div class="about-content">
-          <h2>Matematika terasa berbeda ketika kamu <span>menjadi bagian dari ceritanya.</span></h2>
-          <p>Numeria merupakan game RPG edukasi 2D pixel art yang dikembangkan sebagai media pembelajaran matematika, khususnya materi Sistem Persamaan Linear Dua Variabel (SPLDV). Pemain belajar melalui eksplorasi, interaksi dengan karakter, dan penyelesaian tantangan.</p>
-          <div class="about-points"><div><b>01</b><span>Eksplorasi dunia dan interaksi karakter</span></div><div><b>02</b><span>Materi matematika dalam alur permainan</span></div><div><b>03</b><span>Tantangan untuk melatih pemecahan masalah</span></div></div>
+          <h2 id="about-title">Matematika terasa berbeda ketika kamu <span>menjadi bagian dari ceritanya.</span></h2>
+          <p>
+            Numeria merupakan game RPG edukasi 2D pixel art yang dikembangkan
+            sebagai media pembelajaran matematika, khususnya materi Sistem
+            Persamaan Linear Dua Variabel (SPLDV). Pemain belajar melalui
+            eksplorasi, interaksi dengan karakter, dan penyelesaian tantangan.
+          </p>
+          <div class="about-points">
+            <div><b>01</b><span>Eksplorasi dunia dan interaksi karakter</span></div>
+            <div><b>02</b><span>Materi matematika dalam alur permainan</span></div>
+            <div><b>03</b><span>Tantangan untuk melatih pemecahan masalah</span></div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section features-section" id="fitur">
+    <!-- Features -->
+    <section class="section features-section" id="fitur" aria-labelledby="features-title">
       <div class="container">
-        <div class="section-heading"><div><div class="section-kicker">DIDESAIN UNTUK BELAJAR <span>02</span></div><h2>Belajar lewat <span>petualangan.</span></h2></div><p>Perpaduan eksplorasi RPG dan aktivitas matematika untuk pengalaman belajar yang lebih aktif.</p></div>
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">DIDESAIN UNTUK BELAJAR <span>02</span></div>
+            <h2 id="features-title">Belajar lewat <span>petualangan.</span></h2>
+          </div>
+          <p>Perpaduan eksplorasi RPG dan aktivitas matematika untuk pengalaman belajar yang lebih aktif.</p>
+        </div>
+
         <div class="feature-grid">
-          <article class="feature-card"><div class="feature-number">01</div><div class="feature-icon icon-blue">▤</div><h3>Materi SPLDV</h3><p>Pelajari konsep dan metode penyelesaian SPLDV secara bertahap di dalam permainan.</p><span class="feature-line"></span></article>
-          <article class="feature-card"><div class="feature-number">02</div><div class="feature-icon icon-violet">⌖</div><h3>Eksplorasi & quest</h3><p>Jelajahi area Numeria, temui NPC, dan selesaikan misi dengan konteks permasalahan.</p><span class="feature-line"></span></article>
-          <article class="feature-card"><div class="feature-number">03</div><div class="feature-icon icon-green">⌁</div><h3>Visualisasi GeoGebra</h3><p>Hubungkan konsep persamaan dengan representasi grafik untuk membantu memahami solusi.</p><span class="feature-line"></span></article>
-          <article class="feature-card"><div class="feature-number">04</div><div class="feature-icon icon-orange">✧</div><h3>Tantangan interaktif</h3><p>Uji pemahaman melalui aktivitas dan tantangan pembelajaran yang terintegrasi.</p><span class="feature-line"></span></article>
+          <article class="feature-card">
+            <div class="feature-number">01</div><div class="feature-icon icon-blue" aria-hidden="true">▤</div>
+            <h3>Materi SPLDV</h3>
+            <p>Pelajari konsep dan metode penyelesaian SPLDV secara bertahap di dalam permainan.</p>
+            <span class="feature-line" aria-hidden="true"></span>
+          </article>
+          <article class="feature-card">
+            <div class="feature-number">02</div><div class="feature-icon icon-violet" aria-hidden="true">⌖</div>
+            <h3>Eksplorasi &amp; quest</h3>
+            <p>Jelajahi area Numeria, temui NPC, dan selesaikan misi dengan konteks permasalahan.</p>
+            <span class="feature-line" aria-hidden="true"></span>
+          </article>
+          <article class="feature-card">
+            <div class="feature-number">03</div><div class="feature-icon icon-green" aria-hidden="true">⌁</div>
+            <h3>Visualisasi GeoGebra</h3>
+            <p>Hubungkan konsep persamaan dengan representasi grafik untuk membantu memahami solusi.</p>
+            <span class="feature-line" aria-hidden="true"></span>
+          </article>
+          <article class="feature-card">
+            <div class="feature-number">04</div><div class="feature-icon icon-orange" aria-hidden="true">✧</div>
+            <h3>Tantangan interaktif</h3>
+            <p>Uji pemahaman melalui aktivitas dan tantangan pembelajaran yang terintegrasi.</p>
+            <span class="feature-line" aria-hidden="true"></span>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section gallery-section" id="galeri">
+    <!-- Gallery -->
+    <section class="section gallery-section" id="galeri" aria-labelledby="gallery-title">
       <div class="container">
-        <div class="section-heading gallery-heading"><div><div class="section-kicker">SECUIL DUNIA NUMERIA <span>03</span></div><h2>Lihat lebih dekat.</h2></div><p>Cuplikan aktivitas, lingkungan, dan materi yang akan kamu temui selama petualangan.</p></div>
+        <div class="section-heading gallery-heading">
+          <div>
+            <div class="section-kicker">SECUIL DUNIA NUMERIA <span>03</span></div>
+            <h2 id="gallery-title">Lihat lebih dekat.</h2>
+          </div>
+          <p>Cuplikan aktivitas, lingkungan, dan materi yang akan kamu temui selama petualangan.</p>
+        </div>
+
         <div class="gallery-grid">
-          <button class="gallery-item gallery-large" type="button" data-image="./assets/ss2.png" data-caption="Eksplorasi Academy Numeria"><img src="./assets/ss2.png" alt="Area Academy Numeria dengan pilihan materi SPLDV"><span class="gallery-label"><b>01</b> Eksplorasi Academy Numeria <i>↗</i></span></button>
-          <button class="gallery-item" type="button" data-image="./assets/ss1.png" data-caption="Belajar melalui visualisasi grafik"><img src="./assets/ss1.png" alt="Contoh pembelajaran SPLDV menggunakan metode grafik"><span class="gallery-label"><b>02</b> Visualisasi pembelajaran <i>↗</i></span></button>
-          <button class="gallery-item" type="button" data-image="./assets/ss3.png" data-caption="Quest pemecahan masalah Numeria"><img src="./assets/ss3.png" alt="Surat quest Balai Permasalahan Numeria"><span class="gallery-label"><b>03</b> Quest pemecahan masalah <i>↗</i></span></button>
+          <button class="gallery-item gallery-large" type="button" data-image="./assets/ss2.png" data-caption="Eksplorasi Academy Numeria" aria-label="Perbesar gambar Academy Numeria">
+            <img src="./assets/ss2.png" alt="Area Academy Numeria dengan pilihan materi SPLDV">
+            <span class="gallery-label"><b>01</b> Eksplorasi Academy Numeria <i>↗</i></span>
+          </button>
+          <button class="gallery-item" type="button" data-image="./assets/ss1.png" data-caption="Belajar melalui visualisasi grafik" aria-label="Perbesar gambar visualisasi pembelajaran">
+            <img src="./assets/ss1.png" alt="Contoh pembelajaran SPLDV menggunakan metode grafik">
+            <span class="gallery-label"><b>02</b> Visualisasi pembelajaran <i>↗</i></span>
+          </button>
+          <button class="gallery-item" type="button" data-image="./assets/ss3.png" data-caption="Quest pemecahan masalah Numeria" aria-label="Perbesar gambar quest Numeria">
+            <img src="./assets/ss3.png" alt="Surat quest Balai Permasalahan Numeria">
+            <span class="gallery-label"><b>03</b> Quest pemecahan masalah <i>↗</i></span>
+          </button>
         </div>
       </div>
     </section>
 
-    <section class="download-cta">
-      <div class="container cta-inner"><div><div class="section-kicker">PETUALANGANMU MENUNGGU</div><h2>Siap memasuki dunia Numeria?</h2><p>Mulai perjalanan belajar matematika melalui petualangan RPG.</p></div><a class="button button-light" href="#download" data-open-download>Unduh game <span>↓</span></a></div>
+    <!-- Final call to action -->
+    <section class="download-cta" aria-labelledby="download-cta-title">
+      <div class="container cta-inner">
+        <div>
+          <div class="section-kicker">PETUALANGANMU MENUNGGU</div>
+          <h2 id="download-cta-title">Siap memasuki dunia Numeria?</h2>
+          <p>Mulai perjalanan belajar matematika melalui petualangan RPG.</p>
+        </div>
+        <button class="button button-light" type="button" data-open-download>Unduh game <span>↓</span></button>
+      </div>
     </section>
   </main>
 
-  <footer class="footer"><div class="container footer-top"><a class="brand footer-brand" href="#top"><span class="brand-mark">N</span><span>numeria<span class="brand-dot">.</span></span></a><p>Petualangan edukasi matematika dalam dunia RPG 2D.</p><a href="#top" class="back-top">Kembali ke atas ↑</a></div><div class="container footer-bottom"><span>© <span id="year">2026</span> Numeria</span><span>Dikembangkan oleh Sidhik Hidayatullah · Pendidikan Matematika UNNES</span></div></footer>
+  <footer class="footer">
+    <div class="container footer-top">
+      <a class="brand footer-brand" href="#top"><span class="brand-mark">N</span><span>numeria<span class="brand-dot">.</span></span></a>
+      <p>Petualangan edukasi matematika dalam dunia RPG 2D.</p>
+      <a href="#top" class="back-top">Kembali ke atas ↑</a>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span data-current-year></span> Numeria</span>
+      <span>Dikembangkan oleh Sidhik Hidayatullah · Pendidikan Matematika UNNES</span>
+    </div>
+  </footer>
 
+  <!-- Download platform dialog -->
   <div class="download-modal" id="download-modal" aria-hidden="true">
     <div class="download-backdrop" data-close-download></div>
-    <section class="download-dialog" role="dialog" aria-modal="true" aria-labelledby="download-title" aria-describedby="download-description">
+    <section class="download-dialog" role="dialog" aria-modal="true" aria-labelledby="download-title" aria-describedby="download-description" tabindex="-1">
       <button class="download-close" type="button" aria-label="Tutup pilihan unduhan" data-close-download>×</button>
       <div class="download-modal-brand"><span class="brand-mark">N</span><span>numeria<span class="brand-dot">.</span></span></div>
       <div class="download-modal-kicker">DOWNLOAD CENTER</div>
       <h2 id="download-title">Pilih platformmu.</h2>
       <p id="download-description">Unduh Numeria sesuai perangkat yang kamu gunakan.</p>
       <div class="platform-list">
-        <a class="platform-option platform-available" href="https://github.com/inisidhik/numeria/releases/latest/download/Numeria-v1.0.0-Android.apk">
+        <a class="platform-option platform-available" href="#" data-download-platform="android">
           <span class="platform-icon android-icon" aria-hidden="true">◆</span>
           <span class="platform-copy"><strong>Android</strong><small>Unduh file APK</small></span>
           <span class="platform-action">Unduh <b>↓</b></span>
@@ -121,6 +240,12 @@
       <p class="download-modal-note">Pastikan perangkatmu mengizinkan instalasi aplikasi dari sumber yang kamu percayai.</p>
     </section>
   </div>
-  <div class="lightbox" aria-hidden="true" role="dialog" aria-label="Pratinjau screenshot"><button class="lightbox-close" type="button" aria-label="Tutup">×</button><img src="" alt=""><p></p></div>
+
+  <!-- Gallery lightbox -->
+  <div class="lightbox" aria-hidden="true" role="dialog" aria-label="Pratinjau screenshot">
+    <button class="lightbox-close" type="button" aria-label="Tutup pratinjau">×</button>
+    <img src="" alt="">
+    <p></p>
+  </div>
 </body>
 </html>
