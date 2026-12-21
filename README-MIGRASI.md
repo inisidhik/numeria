@@ -33,3 +33,12 @@ Website menggunakan HTML5, CSS3, dan JavaScript murni. Tidak memerlukan Node.js,
 ## Catatan download
 
 Halaman `download/index.html` mengarahkan pengguna ke folder Google Drive Numeria yang dikonfigurasi pada file tersebut. Pastikan folder Google Drive memiliki akses yang sesuai.
+
+
+## Unduhan Android
+
+Tombol Android pada popup dan halaman download menggunakan GitHub Releases:
+
+https://github.com/inisidhik/numeria/releases/latest/download/Numeria-v1.0.0-Android.apk
+
+Untuk rilis berikutnya, pastikan nama asset APK sama atau perbarui URL pada `index.html` dan `download/index.html`.
