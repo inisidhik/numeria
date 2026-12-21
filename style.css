@@ -7,7 +7,7 @@
    5. Gallery and footer
    6. Download dialog and lightbox
    7. Responsive and accessibility rules
-   ========================================================================== *
+   ========================================================================== */
 :root {
   --bg:#f7f8fc;
   --surface:#fff;
@@ -847,7 +847,7 @@ button {
     animation:none!important
   }
 }
-/* Download platform modal *
+/* Download platform modal */
 .download-modal {
   position:fixed;
   inset:0;
