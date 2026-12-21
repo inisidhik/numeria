@@ -1,123 +1,98 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Numeria - Educational RPG Game</title>
-
-<link rel="stylesheet" href="style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Numeria adalah game RPG edukasi matematika yang mengajak siswa menjelajahi dunia, menyelesaikan quest, dan mempelajari SPLDV.">
+  <title>Numeria — Petualangan Belajar Matematika</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Navigasi utama">
+      <a class="brand" href="#top" aria-label="Numeria beranda"><span class="brand-mark">N</span><span>numeria<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false"><span></span><span></span></button>
+      <div class="nav-links">
+        <a href="#tentang">Tentang</a>
+        <a href="#fitur">Fitur</a>
+        <a href="#galeri">Galeri</a>
+        <a class="nav-download" href="download/">Unduh game <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
 
-<header>
+  <main>
+    <section class="hero">
+      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> EDUCATIONAL ROLE-PLAYING GAME</div>
+          <h1>Belajar matematika,<br><span>mulai petualangan.</span></h1>
+          <p class="hero-lead">Masuki dunia Numeria. Jelajahi tempat baru, temui karakter unik, selesaikan quest, dan pahami Sistem Persamaan Linear Dua Variabel dengan cara yang lebih menyenangkan.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="download/">Unduh Numeria <span aria-hidden="true">↓</span></a>
+            <a class="button button-ghost" href="#galeri">Lihat gameplay <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-meta"><span><i class="meta-icon">✦</i> RPG 2D Pixel Art</span><span><i class="meta-icon">⌘</i> Pembelajaran SPLDV</span></div>
+        </div>
+        <div class="hero-visual">
+          <div class="visual-frame">
+            <img src="assets/ss2.png" alt="Tampilan gameplay Numeria di dalam Academy Numeria">
+            <div class="visual-caption"><span class="live-dot"></span><span><strong>Explore Numeria</strong><small>Belajar melalui pengalaman bermain</small></span><span class="caption-arrow">↗</span></div>
+          </div>
+          <div class="float-card float-card-top"><span class="float-icon">✧</span><span><strong>Learn by playing</strong><small>Petualangan edukatif</small></span></div>
+          <div class="float-card float-card-bottom"><span class="float-icon purple">⌁</span><span><strong>Quest & discovery</strong><small>Setiap misi punya cerita</small></span></div>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span>01 / INTRODUCING NUMERIA</span><span class="scroll-cue">SCROLL TO EXPLORE <b>↓</b></span></div>
+    </section>
 
-<h1>🎮 NUMERIA</h1>
+    <section class="section about-section" id="tentang">
+      <div class="container about-grid">
+        <div class="section-kicker">TENTANG NUMERIA <span>01</span></div>
+        <div class="about-content">
+          <h2>Matematika terasa berbeda ketika kamu <span>menjadi bagian dari ceritanya.</span></h2>
+          <p>Numeria merupakan game RPG edukasi 2D pixel art yang dikembangkan sebagai media pembelajaran matematika, khususnya materi Sistem Persamaan Linear Dua Variabel (SPLDV). Pemain belajar melalui eksplorasi, interaksi dengan karakter, dan penyelesaian tantangan.</p>
+          <div class="about-points"><div><b>01</b><span>Eksplorasi dunia dan interaksi karakter</span></div><div><b>02</b><span>Materi matematika dalam alur permainan</span></div><div><b>03</b><span>Tantangan untuk melatih pemecahan masalah</span></div></div>
+        </div>
+      </div>
+    </section>
 
-<p>
-Game RPG Edukasi Matematika berbantuan GeoGebra
-</p>
+    <section class="section features-section" id="fitur">
+      <div class="container">
+        <div class="section-heading"><div><div class="section-kicker">DIDESAIN UNTUK BELAJAR <span>02</span></div><h2>Belajar lewat <span>petualangan.</span></h2></div><p>Perpaduan eksplorasi RPG dan aktivitas matematika untuk pengalaman belajar yang lebih aktif.</p></div>
+        <div class="feature-grid">
+          <article class="feature-card"><div class="feature-number">01</div><div class="feature-icon icon-blue">▤</div><h3>Materi SPLDV</h3><p>Pelajari konsep dan metode penyelesaian SPLDV secara bertahap di dalam permainan.</p><span class="feature-line"></span></article>
+          <article class="feature-card"><div class="feature-number">02</div><div class="feature-icon icon-violet">⌖</div><h3>Eksplorasi & quest</h3><p>Jelajahi area Numeria, temui NPC, dan selesaikan misi dengan konteks permasalahan.</p><span class="feature-line"></span></article>
+          <article class="feature-card"><div class="feature-number">03</div><div class="feature-icon icon-green">⌁</div><h3>Visualisasi GeoGebra</h3><p>Hubungkan konsep persamaan dengan representasi grafik untuk membantu memahami solusi.</p><span class="feature-line"></span></article>
+          <article class="feature-card"><div class="feature-number">04</div><div class="feature-icon icon-orange">✧</div><h3>Tantangan interaktif</h3><p>Uji pemahaman melalui aktivitas dan tantangan pembelajaran yang terintegrasi.</p><span class="feature-line"></span></article>
+        </div>
+      </div>
+    </section>
 
-<a class="btn"
-href="https://github.com/sidhik-hidayatullah/numeria/releases/latest/download/Numeria.apk">
+    <section class="section gallery-section" id="galeri">
+      <div class="container">
+        <div class="section-heading gallery-heading"><div><div class="section-kicker">SECUIL DUNIA NUMERIA <span>03</span></div><h2>Lihat lebih dekat.</h2></div><p>Cuplikan aktivitas, lingkungan, dan materi yang akan kamu temui selama petualangan.</p></div>
+        <div class="gallery-grid">
+          <button class="gallery-item gallery-large" type="button" data-image="assets/ss2.png" data-caption="Eksplorasi Academy Numeria"><img src="assets/ss2.png" alt="Area Academy Numeria dengan pilihan materi SPLDV"><span class="gallery-label"><b>01</b> Eksplorasi Academy Numeria <i>↗</i></span></button>
+          <button class="gallery-item" type="button" data-image="assets/ss1.png" data-caption="Belajar melalui visualisasi grafik"><img src="assets/ss1.png" alt="Contoh pembelajaran SPLDV menggunakan metode grafik"><span class="gallery-label"><b>02</b> Visualisasi pembelajaran <i>↗</i></span></button>
+          <button class="gallery-item" type="button" data-image="assets/ss3.png" data-caption="Quest pemecahan masalah Numeria"><img src="assets/ss3.png" alt="Surat quest Balai Permasalahan Numeria"><span class="gallery-label"><b>03</b> Quest pemecahan masalah <i>↗</i></span></button>
+        </div>
+      </div>
+    </section>
 
-Download Game
+    <section class="download-cta">
+      <div class="container cta-inner"><div><div class="section-kicker">PETUALANGANMU MENUNGGU</div><h2>Siap memasuki dunia Numeria?</h2><p>Mulai perjalanan belajar matematika melalui petualangan RPG.</p></div><a class="button button-light" href="download/">Unduh game <span>↓</span></a></div>
+    </section>
+  </main>
 
-</a>
+  <footer class="footer"><div class="container footer-top"><a class="brand footer-brand" href="#top"><span class="brand-mark">N</span><span>numeria<span class="brand-dot">.</span></span></a><p>Petualangan edukasi matematika dalam dunia RPG 2D.</p><a href="#top" class="back-top">Kembali ke atas ↑</a></div><div class="container footer-bottom"><span>© <span id="year">2026</span> Numeria</span><span>Dikembangkan oleh Sidhik Hidayatullah · Pendidikan Matematika UNNES</span></div></footer>
 
-</header>
-
-<section>
-
-<h2>Tentang Numeria</h2>
-
-<p>
-
-Numeria merupakan game RPG edukasi yang dikembangkan sebagai media pembelajaran
-matematika pada materi Sistem Persamaan Linear Dua Variabel (SPLDV).
-Game ini menggabungkan eksplorasi, quest, GeoGebra, dan pembelajaran interaktif
-agar siswa memperoleh pengalaman belajar yang lebih bermakna.
-
-</p>
-
-</section>
-
-<section>
-
-<h2>Fitur Utama</h2>
-
-<div class="cards">
-
-<div class="card">
-📚
-<h3>Materi Interaktif</h3>
-<p>Belajar SPLDV secara bertahap.</p>
-</div>
-
-<div class="card">
-🗺️
-<h3>Petualangan RPG</h3>
-<p>Eksplorasi kota Numeria dan selesaikan quest.</p>
-</div>
-
-<div class="card">
-📈
-<h3>GeoGebra</h3>
-<p>Visualisasi grafik SPLDV secara interaktif.</p>
-</div>
-
-<div class="card">
-🏆
-<h3>Misi & Reward</h3>
-<p>Selesaikan tantangan untuk membuka area baru.</p>
-</div>
-
-</div>
-
-</section>
-
-<section>
-
-<h2>Screenshot</h2>
-
-<div class="gallery">
-
-<img src="assets/ss1.png">
-
-<img src="assets/ss2.png">
-
-<img src="assets/ss3.png">
-
-</div>
-
-</section>
-
-<section>
-
-<h2>Pengembang</h2>
-
-<p>
-
-<strong>Sidhik Hidayatullah</strong><br>
-
-Mahasiswa Pendidikan Matematika Universitas Negeri Semarang (UNNES).<br>
-
-Numeria dikembangkan sebagai media pembelajaran dalam penelitian skripsi.
-
-</p>
-
-</section>
-
-<footer>
-
-<p>
-
-© 2026 Numeria
-
-</p>
-
-</footer>
-
+  <div class="lightbox" aria-hidden="true" role="dialog" aria-label="Pratinjau screenshot"><button class="lightbox-close" type="button" aria-label="Tutup">×</button><img src="" alt=""><p></p></div>
 </body>
 </html>
