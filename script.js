@@ -13,6 +13,32 @@
     }));
   }
 
+
+  // Download Center: open platform selector from every download CTA.
+  const downloadModal = document.querySelector('#download-modal');
+  const downloadTriggers = document.querySelectorAll('[data-open-download]');
+  const closeDownloadModal = () => {
+    if (!downloadModal) return;
+    downloadModal.classList.remove('open');
+    downloadModal.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('modal-open');
+  };
+  const openDownloadModal = event => {
+    event.preventDefault();
+    if (!downloadModal) return;
+    downloadModal.classList.add('open');
+    downloadModal.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('modal-open');
+    downloadModal.querySelector('.download-close')?.focus();
+  };
+  downloadTriggers.forEach(trigger => trigger.addEventListener('click', openDownloadModal));
+  downloadModal?.querySelectorAll('[data-close-download]').forEach(button => {
+    button.addEventListener('click', closeDownloadModal);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') closeDownloadModal();
+  });
+
   const lightbox = document.querySelector('.lightbox');
   const lightboxImage = lightbox?.querySelector('img');
   const lightboxCaption = lightbox?.querySelector('p');
